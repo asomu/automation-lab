@@ -1,0 +1,14 @@
+title: Codex Automation Lab Kickoff
+audience: Automation study members
+goal: Explain how pilots become reusable Codex skills
+slide_count: 5
+tone: practical and clear
+key_messages:
+  - Start with small pilots before building reusable skills.
+  - Capture validation rules so automation quality can be checked.
+  - Package stable workflows into Codex skills for reuse.
+sections:
+  - Why Automation Lab
+  - Pilot Workflow
+  - Skill Packaging
+
